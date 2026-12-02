@@ -13,9 +13,9 @@
 下载 *小黑盒.zip* ，将其中的 *heybox-full-archive.user.js* 复制到油猴插件中并启用\
 打开小黑盒帖子详情页(`https://www.xiaoheihe.cn/app/bbs/link/*`)，页面右侧将出现UI面板，通过面板操作即可
 
-以下为一份措辞保守、严格的使用说明与安全声明，可直接作为该软件的随附文档或首次启动确认文本。
 
-<br><br><br><br><br><br>
+
+<br><br><br><br><br><br><br>
 
 # 安全声明
 
