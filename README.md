@@ -1,4 +1,4 @@
-<img width="2064" height="1107" alt="image" src="https://github.com/user-attachments/assets/a1804b97-2316-4838-aaea-98c60d5ad5db" /># WebNativeArchive
+# WebNativeArcgive
 对抖音、小红书、贴吧、B站、小黑盒等网站的部分网页进行原生存档，存档效果尽量接近网页原版<br>
 适用于Windows系统<br>
 <br>
