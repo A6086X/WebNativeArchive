@@ -1,46 +1,46 @@
-# WebNativeArchive
-对抖音、小红书、贴吧、B站、小黑盒等网站的部分网页进行原生存档，存档效果尽量接近网页原版\
-适用于Windows系统\
+<img width="2064" height="1107" alt="image" src="https://github.com/user-attachments/assets/a1804b97-2316-4838-aaea-98c60d5ad5db" /># WebNativeArchive
+对抖音、小红书、贴吧、B站、小黑盒等网站的部分网页进行原生存档，存档效果尽量接近网页原版<br>
+适用于Windows系统<br>
 <br>
-请在阅读文档尾部的安全声明后使用
+请在阅读文档尾部的安全声明后使用<br>
 <br><br><br>
 
 # 使用说明
 
 ## 抖音
 ### 单帖
-下载`抖音.zip`，将其中的`douyin-full-archive.user.js`复制到油猴插件中并启用\
-进入抖音网页后，页面右侧将出现UI面板，通过面板操作即可\
-**请注意**，请确保已经跳转到作品本身的页面，即网址显示为`https://www.douyin.com/note/*`或`https://www.douyin.com/article/*`,而不是`https://www.douyin.com/jingxuan?modal_id=*`、`https://www.douyin.com/?recommend=1`、`https://www.douyin.com/follow`等。你可以通过在作品页面点击分享-复制链接获得短链（`https://v.douyin.com/*`）再由该链接跳转进入作品本身页面\
+下载`抖音.zip`，将其中的`douyin-full-archive.user.js`复制到油猴插件中并启用<br>
+进入抖音网页后，页面右侧将出现UI面板，通过面板操作即可<br>
+**请注意**，请确保已经跳转到作品本身的页面，即网址显示为`https://www.douyin.com/note/*`或`https://www.douyin.com/article/*`,而不是`https://www.douyin.com/jingxuan?modal_id=*`、`https://www.douyin.com/?recommend=1`、`https://www.douyin.com/follow`等。你可以通过在作品页面点击分享-复制链接获得短链（`https://v.douyin.com/*`）再由该链接跳转进入作品本身页面<br>
 **请注意**，对于视频、图集类型的作品，请在作品页面手动点击评论按钮，使得评论区可见后再保存
 ### 账号
-下载`抖音.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`\
-每次使用时，运行`启动.bat`或`app.py`，将唤出UI界面，通过界面操作即可\
+下载`抖音.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
+每次使用时，运行`启动.bat`或`app.py`，将唤出UI界面，通过界面操作即可<br>
 
 <br>
 
 ## 小红书
 **请注意**，小红书的风控非常严格，谨慎使用，后果自负
 ### 单帖
-下载`小红书.zip`，将其中的`xiaohongshu-full-archive.user.js`复制到油猴插件中并启用\
-进入小红书笔记页面后，页面右侧将出现UI面板，通过面板操作即可\
+下载`小红书.zip`，将其中的`xiaohongshu-full-archive.user.js`复制到油猴插件中并启用<br>
+进入小红书笔记页面后，页面右侧将出现UI面板，通过面板操作即可<br>
 ### 账号
-下载`小红书.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`\
-每次使用时，运行`app.py`，将唤出UI界面，通过界面操作即可\
+下载`小红书.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
+每次使用时，运行`app.py`，将唤出UI界面，通过界面操作即可<br>
 
 
 <br>
 
 ## B站图文动态
-下载`B站图文动态.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`\
-每次使用时，运行`启动.bat`，将唤出UI界面，通过界面操作即可\
-仅能保存B站图文动态（`https://www.bilibili.com/opus/*`）
+下载`B站图文动态.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
+每次使用时，运行`启动.bat`，将唤出UI界面，通过界面操作即可<br>
+仅能保存B站图文动态（`https://www.bilibili.com/opus/*`）<br>
 
 <br>
 
 ## 小黑盒
-下载`小黑盒.zip`，将其中的`heybox-full-archive.user.js`复制到油猴插件中并启用\
-打开小黑盒帖子详情页(`https://www.xiaoheihe.cn/app/bbs/link/*`)，页面右侧将出现UI面板，通过面板操作即可
+下载`小黑盒.zip`，将其中的`heybox-full-archive.user.js`复制到油猴插件中并启用<br>
+打开小黑盒帖子详情页(`https://www.xiaoheihe.cn/app/bbs/link/*`)，页面右侧将出现UI面板，通过面板操作即可<br>
 
 
 
