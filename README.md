@@ -13,9 +13,19 @@
 进入抖音网页后，页面右侧将出现UI面板，通过面板操作即可<br>
 **请注意**，请确保已经跳转到作品本身的页面，即网址显示为`https://www.douyin.com/note/*`或`https://www.douyin.com/article/*`,而不是`https://www.douyin.com/jingxuan?modal_id=*`、`https://www.douyin.com/?recommend=1`、`https://www.douyin.com/follow`等。你可以通过在作品页面点击分享-复制链接获得短链（`https://v.douyin.com/*`）再由该链接跳转进入作品本身页面<br>
 **请注意**，对于视频、图集类型的作品，请在作品页面手动点击评论按钮，使得评论区可见后再保存
-### 账号
+### 账号批量
 下载`抖音.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
 每次使用时，运行`启动.bat`或`app.py`，将唤出UI界面，通过界面操作即可<br>
+
+<br>
+
+## 贴吧
+下载`百度贴吧.zip`，将其中的`tieba-full-archive.user.js`复制到油猴插件中并启用<br>
+进入贴吧帖子页面后，页面右侧将出现UI面板，通过面板操作即可<br>
+### 长贴
+对于回复很多的帖子，使用js脚本难以完整保存，建议使用长帖专项保存<br>
+下载`抖音.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
+每次使用时，运行`长帖保存.bat`，将唤出UI界面，通过界面操作即可<br>
 
 <br>
 
@@ -24,9 +34,11 @@
 ### 单帖
 下载`小红书.zip`，将其中的`xiaohongshu-full-archive.user.js`复制到油猴插件中并启用<br>
 进入小红书笔记页面后，页面右侧将出现UI面板，通过面板操作即可<br>
-### 账号
+### 账号批量
 下载`小红书.zip`，首次使用前运行`安装依赖.bat`，如果你的设备中没有Google Chrome浏览器，还需要运行`安装chromium.bat`<br>
 每次使用时，运行`app.py`，将唤出UI界面，通过界面操作即可<br>
+### 检查
+运行`小红书.zip`中的`离线校验工具.bat`，将唤出UI界面，通过界面操作可以检查产物文件的完整性，对比多次保存的产物文件内容（忽略保存时间戳的差异）是否一致<br>
 
 
 <br>
