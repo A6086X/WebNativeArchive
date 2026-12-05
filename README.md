@@ -53,7 +53,7 @@
 
 ## 小黑盒
 下载`小黑盒.zip`，将其中的`heybox-full-archive.user.js`复制到油猴插件中并启用<br>
-打开小黑盒帖子详情页(`https://www.xiaoheihe.cn/app/bbs/link/*`)，页面右侧将出现UI面板，通过面板操作即可<br>
+进入小黑盒帖子页面后，页面右侧将出现UI面板，通过面板操作即可<br>
 
 
 
